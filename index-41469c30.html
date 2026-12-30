@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فولما | محمصة قهوة مختصة – من المزرعة لكوبك</title>
+<meta name="description" content="محمصة فولما: محاصيل قهوة مختصة محمصة طازجة، ومجموعات توفيرية مع توت باق وأكواب، وشحن مجاني عبر ريدبوكس لكل المملكة.">
+<meta property="og:title" content="فولما | محمصة قهوة مختصة">
+<meta property="og:description" content="محاصيل مختارة من إثيوبيا وكولومبيا والبرازيل وأوغندا، ومجموعات توفيرية مع توت باق فولما.">
+<meta property="og:image" content="https://cdn.files.salla.network/other/465586819/c67736c7-bdee-4cbf-82a9-d5933f6227a1-standard.webp">
+<meta name="theme-color" content="#150f0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --espresso:#150f0b;
+    --bean:#221711;
+    --cream:#f8f2e7;
+    --cream-2:#f2e9da;
+    --sand:#e6d8c1;
+    --ink:#1b1310;
+    --muted:#6b5c4e;
+    --amber:#c1763a;
+    --amber-2:#e0a05c;
+    --line:rgba(27,19,16,.12);
+    --line-light:rgba(248,242,231,.16);
+    --radius:20px;
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Tajawal","Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;
+    background:var(--cream);color:var(--ink);line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3,h4{margin:0;line-height:1.25;font-weight:700}
+  p{margin:0}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:var(--amber)}
+  .eyebrow::before{content:"";width:22px;height:1px;background:var(--amber);display:block}
+  .section{padding:88px 0;scroll-margin-top:76px}
+  .section-head{max-width:720px;margin-bottom:44px}
+  .section-head h2{font-size:clamp(26px,3.4vw,38px);font-weight:800;margin-top:14px;letter-spacing:-.4px}
+  .section-head p{margin-top:14px;color:var(--muted);font-size:17px}
+
+  /* nav */
+  .nav{position:sticky;top:0;z-index:50;background:rgba(21,15,11,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line-light)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+  .brand{display:flex;align-items:baseline;gap:10px;color:var(--cream)}
+  .brand b{font-size:22px;font-weight:800;letter-spacing:.5px}
+  .brand span{font-size:12px;color:rgba(248,242,231,.6)}
+  .nav-links{display:flex;gap:26px;align-items:center}
+  .nav-links a{font-size:14px;color:rgba(248,242,231,.78);transition:color .2s}
+  .nav-links a:hover{color:var(--cream)}
+  .nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--amber);color:#fff;padding:9px 18px;border-radius:999px;font-size:14px;font-weight:700;white-space:nowrap;transition:transform .2s,background .2s}
+  .nav-cta:hover{background:var(--amber-2);transform:translateY(-1px)}
+  @media(max-width:860px){.nav-links{display:none}}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;color:var(--cream);padding:70px 0 80px;
+    background:
+      radial-gradient(900px 520px at 78% 6%, rgba(193,118,58,.26), transparent 62%),
+      radial-gradient(700px 500px at 8% 92%, rgba(193,118,58,.12), transparent 60%),
+      var(--espresso);}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(31px,4.6vw,54px);font-weight:800;line-height:1.2;margin-top:18px;letter-spacing:-.8px}
+  .hero h1 em{font-style:normal;color:var(--amber-2)}
+  .hero .lede{margin-top:20px;font-size:clamp(15.5px,1.5vw,18.5px);color:rgba(248,242,231,.76);max-width:490px}
+  .hero-badge{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line-light);border-radius:999px;padding:7px 16px;font-size:13px;color:rgba(248,242,231,.85);background:rgba(248,242,231,.05)}
+  .dot{width:6px;height:6px;border-radius:50%;background:var(--amber-2);box-shadow:0 0 0 4px rgba(224,160,92,.18);flex:none}
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 30px;border-radius:999px;font-weight:700;font-size:16px;transition:transform .2s,background .2s,border-color .2s}
+  .btn-primary{background:var(--amber);color:#fff;box-shadow:0 12px 30px -12px rgba(193,118,58,.8)}
+  .btn-primary:hover{background:var(--amber-2);transform:translateY(-2px)}
+  .btn-ghost{border:1px solid rgba(248,242,231,.28);color:var(--cream)}
+  .btn-ghost:hover{border-color:rgba(248,242,231,.6);background:rgba(248,242,231,.06)}
+  .hero-trust{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:38px;padding-top:24px;border-top:1px solid var(--line-light);font-size:13.5px;color:rgba(248,242,231,.66)}
+  .hero-trust span{display:inline-flex;align-items:center;gap:8px}
+  .hero-trust svg{flex:none;opacity:.8}
+  .hero-art{position:relative}
+  .hero-art .frame{background:var(--cream-2);border-radius:24px;overflow:hidden;box-shadow:0 40px 90px -50px rgba(0,0,0,.95)}
+  .hero-art img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1.02}
+  .hero-tag{position:absolute;bottom:16px;inset-inline-start:-16px;background:rgba(21,15,11,.88);border:1px solid var(--line-light);backdrop-filter:blur(8px);border-radius:16px;padding:11px 18px;font-size:12.5px;color:rgba(248,242,231,.72);line-height:1.5}
+  .hero-tag b{display:block;font-size:15px;color:var(--cream);font-weight:700}
+  @media(max-width:900px){
+    .hero{padding:34px 0 56px}
+    .hero-grid{grid-template-columns:1fr;gap:32px}
+    .hero-art{max-width:540px;margin:0 auto;width:100%}
+    .hero-art img{aspect-ratio:1/1}
+    .hero-tag{inset-inline-start:auto;inset-inline-end:10px;bottom:10px;padding:9px 14px}
+    .hero-tag b{font-size:13.5px}
+    .cta-row .btn{flex:1 1 170px}
+  }
+
+  /* moments */
+  .moments{background:var(--bean);color:var(--cream)}
+  .moments .section-head p{color:rgba(248,242,231,.62)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line-light);border:1px solid var(--line-light);border-radius:var(--radius);overflow:hidden}
+  .step{background:var(--bean);padding:28px 24px 32px}
+  .step i{font-style:normal;font-size:12px;font-weight:700;color:var(--amber-2);letter-spacing:.5px}
+  .step h3{font-size:18.5px;margin-top:10px}
+  .step p{margin-top:9px;font-size:14px;color:rgba(248,242,231,.62);line-height:1.75}
+  @media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+  /* bundles */
+  .bundle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 26px 50px -30px rgba(27,19,16,.45)}
+  .card-pic{position:relative;background:var(--cream-2);aspect-ratio:1/1;overflow:hidden}
+  .card-pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+  .card:hover .card-pic img{transform:scale(1.04)}
+  .flag{position:absolute;top:13px;inset-inline-start:13px;background:rgba(21,15,11,.86);color:var(--cream);font-size:12px;font-weight:700;padding:6px 13px;border-radius:999px}
+  .card.feat{border-color:rgba(193,118,58,.45);box-shadow:0 24px 60px -38px rgba(193,118,58,.7)}
+  .card.feat .flag{background:var(--amber)}
+  .card-body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+  .card-body h3{font-size:19px}
+  .card-body .sub{margin-top:6px;font-size:14px;color:var(--muted)}
+  .price{display:flex;align-items:center;gap:10px;margin-top:16px;flex-wrap:wrap}
+  .price b{font-size:29px;font-weight:800;letter-spacing:-.5px}
+  .price b small{font-size:14px;font-weight:500;color:var(--muted);margin-inline-start:3px}
+  .price s{color:var(--muted);font-size:15px;opacity:.65}
+  .save{font-size:12.5px;font-weight:700;color:#2f7d54;background:#e7f3ec;padding:3px 10px;border-radius:999px}
+  .includes{margin:16px 0 0;padding:0;list-style:none;font-size:13.8px;color:var(--muted)}
+  .includes li{display:flex;gap:9px;padding:6px 0;border-top:1px solid rgba(27,19,16,.07);line-height:1.6}
+  .includes li:first-child{border-top:0}
+  .includes li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--amber);margin-top:9px;flex:none}
+  .card-cta{margin-top:auto;padding-top:20px}
+  .card-cta a{display:flex;align-items:center;justify-content:center;gap:8px;padding:13px;border-radius:12px;font-weight:700;font-size:15px;background:var(--ink);color:var(--cream);transition:background .2s}
+  .card-cta a:hover{background:var(--amber)}
+  .card.feat .card-cta a{background:var(--amber)}
+  .card.feat .card-cta a:hover{background:var(--ink)}
+  @media(max-width:960px){.bundle-grid{grid-template-columns:1fr;max-width:520px;margin:0 auto}}
+
+  /* compare */
+  .compare{margin-top:56px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+  .compare-hd{padding:20px 24px;border-bottom:1px solid var(--line);display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .compare-hd h3{font-size:18px}
+  .compare-hd span{font-size:13.5px;color:var(--muted)}
+  .t-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{padding:14px 18px;text-align:right;border-bottom:1px solid rgba(27,19,16,.08);vertical-align:middle}
+  thead th{background:var(--cream-2);font-size:12.5px;font-weight:700;color:var(--muted);white-space:nowrap}
+  tbody tr:last-child td{border-bottom:0}
+  tbody th{font-weight:700;white-space:nowrap}
+  td.best{background:rgba(193,118,58,.08);font-weight:700}
+  .t-note{padding:15px 24px;font-size:12.8px;color:var(--muted);border-top:1px solid var(--line);background:var(--cream-2);line-height:1.8}
+  .cmp-m{display:none}
+  @media(max-width:760px){
+    .t-scroll{display:none}
+    .cmp-m{display:grid;gap:10px;padding:14px}
+    .cmp-card{border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+    .cmp-card.top{border-color:rgba(193,118,58,.45);background:rgba(193,118,58,.05)}
+    .cmp-t{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding-bottom:10px;border-bottom:1px solid rgba(27,19,16,.08)}
+    .cmp-t b{font-size:16px}
+    .cmp-t span{font-size:12.5px;color:var(--muted)}
+    .cmp-card dl{margin:0;padding:0}
+    .cmp-card dl>div{display:flex;justify-content:space-between;gap:14px;padding:7px 0;font-size:13.5px}
+    .cmp-card dt{color:var(--muted);flex:none}
+    .cmp-card dd{margin:0;text-align:left;font-weight:700}
+  }
+
+  /* picker */
+  .picker{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+  .pick{background:var(--cream-2);border-radius:16px;padding:22px 24px}
+  .pick b{display:block;font-size:14px;color:var(--amber)}
+  .pick span{display:block;margin-top:7px;font-size:15px;line-height:1.65}
+  @media(max-width:860px){.picker{grid-template-columns:1fr}}
+
+  /* crops menu */
+  .crops{background:var(--cream-2)}
+  .menu-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:52px;align-items:start}
+  .menu-aside{position:sticky;top:88px}
+  .menu-aside .frame{border-radius:20px;overflow:hidden;background:var(--sand)}
+  .menu-aside img{width:100%;aspect-ratio:1/1.05;object-fit:cover;transform:scale(1.08)}
+  .menu-aside .cap{margin-top:16px;font-size:13.5px;color:var(--muted);line-height:1.8}
+  .menu{border-top:1px solid var(--line)}
+  .row{display:grid;grid-template-columns:1fr auto;gap:6px 20px;padding:20px 4px;border-bottom:1px solid var(--line);transition:background .2s,padding .2s}
+  .row:hover{background:rgba(255,255,255,.6)}
+  .row-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .row h3{font-size:18px}
+  .origin{font-size:11.5px;font-weight:700;color:var(--amber);background:rgba(193,118,58,.12);padding:2px 9px;border-radius:999px;white-space:nowrap}
+  .row p{grid-column:1;font-size:14px;color:var(--muted);line-height:1.7;margin-top:2px}
+  .row-price{grid-row:1/3;align-self:center;text-align:left;font-size:19px;font-weight:800;white-space:nowrap}
+  .row-price small{font-size:12px;font-weight:500;color:var(--muted)}
+  .menu-note{margin-top:18px;font-size:12.8px;color:var(--muted)}
+  @media(max-width:960px){
+    .menu-wrap{grid-template-columns:1fr;gap:28px}
+    .menu-aside{display:none}
+  }
+
+  /* extras */
+  .extras{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+  .extra{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px}
+  .extra img{width:70px;height:70px;border-radius:11px;object-fit:cover;background:var(--cream-2);flex:none}
+  .extra h4{font-size:14.5px;line-height:1.4}
+  .extra p{font-size:12.8px;color:var(--muted);margin-top:3px;line-height:1.55}
+  .extra b{font-size:14.5px;display:block;margin-top:5px}
+  @media(max-width:900px){.extras{grid-template-columns:1fr;max-width:540px}}
+
+  /* reviews */
+  .reviews{background:var(--espresso);color:var(--cream)}
+  .reviews .section-head p{color:rgba(248,242,231,.62)}
+  .rev-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .rev{border:1px solid var(--line-light);border-radius:16px;padding:24px;background:rgba(248,242,231,.035);display:flex;flex-direction:column}
+  .rev .q{font-size:26px;color:var(--amber-2);line-height:1;opacity:.6;font-family:Georgia,serif}
+  .rev p{margin-top:10px;font-size:14.8px;line-height:1.85;color:rgba(248,242,231,.88)}
+  .rev cite{display:block;margin-top:auto;padding-top:16px;font-style:normal;font-size:12.5px;color:rgba(248,242,231,.5)}
+  @media(max-width:960px){.rev-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.rev-grid{grid-template-columns:1fr}}
+
+  /* faq */
+  .faq{max-width:820px;margin:0 auto}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{cursor:pointer;list-style:none;padding:20px 0;font-size:16.5px;font-weight:700;display:flex;justify-content:space-between;gap:16px;align-items:center}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-size:22px;font-weight:400;color:var(--amber);line-height:1;flex:none;transition:transform .2s}
+  .faq details[open] summary::after{content:"–"}
+  .faq .a{padding:0 0 22px;color:var(--muted);font-size:15px;line-height:1.9;max-width:700px}
+
+  /* closing */
+  .closing{background:radial-gradient(700px 400px at 20% 0%, rgba(193,118,58,.24), transparent 65%),var(--bean);color:var(--cream);text-align:center;padding:88px 0}
+  .closing h2{font-size:clamp(25px,3.6vw,40px);font-weight:800;line-height:1.32;letter-spacing:-.5px}
+  .closing p{margin:16px auto 0;max-width:560px;color:rgba(248,242,231,.72);font-size:16.5px}
+  .closing .cta-row{justify-content:center}
+  .closing .tiny{margin-top:24px;font-size:12.5px;color:rgba(248,242,231,.45)}
+
+  /* footer */
+  footer{background:var(--espresso);color:rgba(248,242,231,.6);padding:44px 0 40px;font-size:13.5px;border-top:1px solid var(--line-light)}
+  .foot{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap;align-items:flex-start}
+  .foot b{color:var(--cream);font-size:17px;font-weight:800}
+  .foot .links{display:flex;flex-direction:column;gap:8px}
+  .foot a:hover{color:var(--cream)}
+  .foot-note{margin-top:26px;padding-top:22px;border-top:1px solid var(--line-light);font-size:12.5px;line-height:1.95;color:rgba(248,242,231,.42);max-width:780px}
+
+  /* mobile bar */
+  .mbar{display:none}
+  @media(max-width:760px){
+    .row{grid-template-columns:1fr auto}
+    .row-price{grid-row:1;align-self:start;padding-top:1px}
+    .row p{grid-column:1/-1}
+  }
+  @media(max-width:700px){
+    .section{padding:58px 0}
+    .cta-row{flex-direction:column;align-items:stretch;gap:10px}
+    .cta-row .btn{flex:none;width:100%;padding:14px 20px}
+    .hero .cta-row{margin-top:26px}
+    .wrap{padding:0 18px}
+    .section-head{margin-bottom:30px}
+    .mbar{display:flex;gap:10px;position:fixed;bottom:0;left:0;right:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(21,15,11,.95);backdrop-filter:blur(12px);border-top:1px solid var(--line-light)}
+    .mbar a{flex:1;text-align:center;padding:13px 8px;border-radius:12px;font-weight:700;font-size:14.5px}
+    .mbar .m1{background:var(--amber);color:#fff}
+    .mbar .m2{border:1px solid rgba(248,242,231,.28);color:var(--cream)}
+    body{padding-bottom:74px}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-in">
+    <div class="brand"><b>فولما</b><span>محمصة قهوة مختصة</span></div>
+    <div class="nav-links">
+      <a href="#bundles">المجموعات</a>
+      <a href="#crops">المحاصيل</a>
+      <a href="#extras">الأظرف والملحقات</a>
+      <a href="#faq">أسئلة</a>
+    </div>
+    <a class="nav-cta" href="https://wa.me/966579598681" target="_blank" rel="noopener">تواصل واتساب</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-badge"><span class="dot"></span> تحميص طازج · شحن لكل المملكة</span>
+      <h1>من المزرعة لكوبك،<br><em>لحظة تصنع التجربة</em></h1>
+      <p class="lede">
+        محاصيل مختارة من إثيوبيا وكولومبيا والبرازيل وأوغندا، نحمّصها بعناية عشان يبرز العطر أول،
+        وتوصلك مع توت باق فولما وأكوابك الورقية في مجموعة واحدة.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://volmaroastery.com" target="_blank" rel="noopener">اطلب من المتجر</a>
+        <a class="btn btn-ghost" href="https://wa.me/966579598681" target="_blank" rel="noopener">اسألنا على واتساب</a>
+      </div>
+      <div class="hero-trust">
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h13v10H3z"/><path d="M16 10h4l1 3v4h-5z"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg> شحن مجاني عبر ريدبوكس</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 3v6c0 5-3.5 7.6-7 9-3.5-1.4-7-4-7-9V6z"/></svg> تحميص عند الطلب</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12l5 5L20 6"/></svg> تقييمات العملاء على المتجر</span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="frame">
+        <img src="https://cdn.files.salla.network/other/465586819/c67736c7-bdee-4cbf-82a9-d5933f6227a1-standard.webp" alt="المجموعة السداسية من فولما: ست عبوات قهوة مختصة مع توت باق" loading="eager">
+      </div>
+      <div class="hero-tag"><b>3 مجموعات توفيرية</b> تبدأ من 109 ر.س</div>
+    </div>
+  </div>
+</header>
+
+<section class="section moments">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">أربع لحظات</span>
+      <h2>الحكاية تبدأ من غصن</h2>
+      <p>كل كيس فولما يمر بأربع لحظات قبل ما يوصل كوبك. نفس الترتيب، من أول ثمرة لحد أول فوحان.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><i>1 · النضج</i><h3>تبدأ الحكاية من غصن</h3><p>ثمار البن تنضج على مهل في المرتفعات، والانتظار جزء من الطعم.</p></div>
+      <div class="step"><i>2 · الاختيار</i><h3>حبة… حبة</h3><p>محاصيل مختارة بعناية، ومن قلب كل ثمرة تطلع حبتين البن.</p></div>
+      <div class="step"><i>3 · التحميص</i><h3>هنا يتشكّل العطر</h3><p>نحمّص عشان يبرز العطر أول، قبل أي نكهة تانية في الكوب.</p></div>
+      <div class="step"><i>4 · الفوحان</i><h3>أول ما يفوح العطر</h3><p>مع أول قطرة، تبدأ التجربة اللي بتقارنها بكل قهوة شربتها.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="bundles">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">المجموعات التوفيرية</span>
+      <h2>ثلاث مجموعات، ولكل واحدة سبب</h2>
+      <p>نفس المحاصيل اللي بنبيعها لوحدها، بس مجمّعة بسعر أقل، ومعاها توت باق فولما وأكواب ورقية وملصقات. الشحن مجاني داخل كل مجموعة عبر ريدبوكس.</p>
+    </div>
+
+    <div class="bundle-grid">
+      <article class="card">
+        <div class="card-pic">
+          <span class="flag">750 جم · 3 محاصيل</span>
+          <img src="https://cdn.files.salla.network/other/465586819/dfe5ca22-b706-48be-ae1c-7cf43a64f757-original.webp" alt="مجموعة التوازن – 3 محاصيل متنوعة مع توت باق" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>مجموعة التوازن</h3>
+          <p class="sub">3 محاصيل متنوعة مع توت باق</p>
+          <div class="price"><b>109<small>ر.س</small></b><s>145</s><span class="save">وفّر 36</span></div>
+          <ul class="includes">
+            <li>التورا – كولومبيا 250 جم</li>
+            <li>شلشلي – إثيوبيا 250 جم</li>
+            <li>موجيانا – البرازيل 250 جم</li>
+            <li>توت باق فولما + 3 أكواب ورقية + ملصقات</li>
+            <li>شحن مجاني عبر ريدبوكس</li>
+          </ul>
+          <div class="card-cta"><a href="https://volmaroastery.com/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B2%D9%86---3-%D9%85%D8%AD%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D8%AA%D9%86%D9%88%D8%B9%D8%A9-%D9%85%D8%B9-%D8%AA%D9%88%D8%AA-%D8%A8%D8%A7%D9%82/p544308394" target="_blank" rel="noopener">اطلب المجموعة</a></div>
+        </div>
+      </article>
+
+      <article class="card feat">
+        <div class="card-pic">
+          <span class="flag">1 كيلو · 4 محاصيل</span>
+          <img src="https://cdn.files.salla.network/other/465586819/a8fa9ccd-68bf-47ae-893d-276677260e9a-original.webp" alt="مجموعة الكرم – 1 كيلو محاصيل قهوة مختصة منوعة مع توت باق" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>مجموعة الكرم</h3>
+          <p class="sub">1 كيلو محاصيل منوعة مع توت باق</p>
+          <div class="price"><b>159<small>ر.س</small></b><s>220</s><span class="save">وفّر 61</span></div>
+          <ul class="includes">
+            <li>كاوكا – كولومبيا 250 جم</li>
+            <li>موجيانا – البرازيل 250 جم</li>
+            <li>تامو – أوغندا 250 جم</li>
+            <li>شلشلي – إثيوبيا 250 جم</li>
+            <li>توت باق فولما الكبير + 4 أكواب + ستيكرات</li>
+            <li>شحن مجاني عبر ريدبوكس</li>
+          </ul>
+          <div class="card-cta"><a href="https://volmaroastery.com/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D9%83%D8%B1%D9%85-1-%D9%83%D9%8A%D9%84%D9%88-%D9%82%D9%87%D9%88%D8%A9-%D9%85%D8%AE%D8%AA%D8%B5%D8%A9-%D9%85%D8%AD%D9%85%D8%B5%D8%A9-%D9%81%D9%88%D9%84%D9%85%D8%A7/p1401091912" target="_blank" rel="noopener">اطلب المجموعة</a></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-pic">
+          <span class="flag">1.5 كيلو · 6 محاصيل</span>
+          <img src="https://cdn.files.salla.network/other/465586819/c67736c7-bdee-4cbf-82a9-d5933f6227a1-standard.webp" alt="المجموعة السداسية – 1.5 كيلو قهوة مختصة مع توت باق" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>المجموعة السداسية</h3>
+          <p class="sub">1.5 كيلو قهوة مختصة مع توت باق</p>
+          <div class="price"><b>199<small>ر.س</small></b><s>330</s><span class="save">وفّر 131</span></div>
+          <ul class="includes">
+            <li>كاوكا · شلشلي · التورا</li>
+            <li>موجيانا · مزيج كلاس · تامو</li>
+            <li>6 عبوات × 250 جم</li>
+            <li>توت باق فولما الكبير + 6 أكواب + ستيكرات</li>
+            <li>شحن مجاني عبر ريدبوكس</li>
+          </ul>
+          <div class="card-cta"><a href="https://volmaroastery.com/%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D8%AF%D8%A7%D8%B3%D9%8A%D8%A9-15-%D9%83%D9%8A%D9%84%D9%88-%D9%82%D9%87%D9%88%D8%A9-%D9%85%D8%AE%D8%AA%D8%B5%D8%A9-%D9%85%D8%B9-%D8%AA%D9%88%D8%AA-%D8%A8%D8%A7%D9%82/p1574135508" target="_blank" rel="noopener">اطلب المجموعة</a></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="compare">
+      <div class="compare-hd">
+        <h3>مقارنة سريعة</h3>
+        <span>نفس أرقام المتجر، جنب بعض</span>
+      </div>
+      <div class="t-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>المجموعة</th>
+              <th>القهوة</th>
+              <th>عدد المحاصيل</th>
+              <th>معاها</th>
+              <th>سعر العبوة 250 جم</th>
+              <th>السعر</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>التوازن</th>
+              <td>750 جم</td>
+              <td>3</td>
+              <td>توت باق + 3 أكواب + ملصقات</td>
+              <td>36.3 ر.س</td>
+              <td>109 ر.س <s style="opacity:.55;font-size:12.5px">145</s></td>
+            </tr>
+            <tr>
+              <th>الكرم</th>
+              <td>1 كيلو</td>
+              <td>4</td>
+              <td>توت باق كبير + 4 أكواب + ستيكرات</td>
+              <td>39.8 ر.س</td>
+              <td>159 ر.س <s style="opacity:.55;font-size:12.5px">220</s></td>
+            </tr>
+            <tr>
+              <th>السداسية</th>
+              <td>1.5 كيلو</td>
+              <td>6</td>
+              <td>توت باق كبير + 6 أكواب + ستيكرات</td>
+              <td class="best">33.2 ر.س</td>
+              <td class="best">199 ر.س <s style="opacity:.55;font-size:12.5px">330</s></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cmp-m">
+        <div class="cmp-card">
+          <div class="cmp-t"><b>مجموعة التوازن</b><span>750 جم · 3 محاصيل</span></div>
+          <dl>
+            <div><dt>معاها</dt><dd>توت باق + 3 أكواب + ملصقات</dd></div>
+            <div><dt>سعر العبوة 250 جم</dt><dd>36.3 ر.س</dd></div>
+            <div><dt>السعر</dt><dd>109 ر.س</dd></div>
+          </dl>
+        </div>
+        <div class="cmp-card top">
+          <div class="cmp-t"><b>مجموعة الكرم</b><span>1 كيلو · 4 محاصيل</span></div>
+          <dl>
+            <div><dt>معاها</dt><dd>توت باق كبير + 4 أكواب + ستيكرات</dd></div>
+            <div><dt>سعر العبوة 250 جم</dt><dd>39.8 ر.س</dd></div>
+            <div><dt>السعر</dt><dd>159 ر.س</dd></div>
+          </dl>
+        </div>
+        <div class="cmp-card">
+          <div class="cmp-t"><b>المجموعة السداسية</b><span>1.5 كيلو · 6 محاصيل</span></div>
+          <dl>
+            <div><dt>معاها</dt><dd>توت باق كبير + 6 أكواب + ستيكرات</dd></div>
+            <div><dt>سعر العبوة 250 جم</dt><dd>33.2 ر.س</dd></div>
+            <div><dt>السعر</dt><dd>199 ر.س</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="t-note">سعر العبوة محسوب من سعر المجموعة ÷ عدد العبوات. لو الاستهلاك اليومي هو الأساس، السداسية هي الأوفر للعبوة، لكن الكرم أهدى لو مش عايز 6 أنواع في نفس الشهر.</div>
+    </div>
+
+    <div class="picker">
+      <div class="pick"><b>تجربتك الأولى</b><span>التوازن – 3 محاصيل من 3 دول بـ 109 ر.س، وتقدر تعرف ذوقك من غير ما تشتري كيلو كامل.</span></div>
+      <div class="pick"><b>الاستهلاك الشهري</b><span>الكرم – 4 محاصيل بكيلو كامل، تنويع أكتر من التوازن بـ 50 ر.س بس، وتوت باق كبير.</span></div>
+      <div class="pick"><b>الأوفر للفنجان</b><span>السداسية – 33.2 ر.س للعبوة، أرخص سعر للعبوة عند فولما، و6 محاصيل تجربهم كلهم.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section crops" id="crops">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">المحاصيل</span>
+      <h2>محاصيل بـ 250 جرام، كل واحد بمنشأه وإيحاءاته</h2>
+      <p>نفس المحاصيل اللي جوه المجموعات، لو حبيت تختار نوع واحد بس. كل واحد بإيحاءاته ومنشأه.</p>
+    </div>
+
+    <div class="menu-wrap">
+      <aside class="menu-aside">
+        <div class="frame">
+          <img src="https://cdn.files.salla.network/homepage/465586819/92fd69e1-7abc-4abe-a0b4-0f9a349dd60b-original.webp" alt="كيس محاصيل فولما الكرافت" loading="lazy">
+        </div>
+        <p class="cap">كل محصول بيتحمّص لوحده، وبيوصل بملصق المنشأ والإيحاءات. تقدر تطلب 250 جرام للتجربة، أو كيلو لو المحصول عجبك.</p>
+      </aside>
+
+      <div class="menu">
+        <a class="row" href="https://volmaroastery.com" target="_blank" rel="noopener">
+          <div class="row-top"><h3>موجيانا</h3><span class="origin">البرازيل</span></div>
+          <div class="row-price">39 <small>ر.س</small></div>
+          <p>سكر بني، جوز، وشوكولاتة – كلاسيكية متوازنة تبدأ بالعطر قبل الرشفة.</p>
+        </a>
+        <a class="row" href="https://volmaroastery.com" target="_blank" rel="noopener">
+          <div class="row-top"><h3>التورا</h3><span class="origin">كولومبيا · 2100 م</span></div>
+          <div class="row-price">52.02 <small>ر.س</small></div>
+          <p>أناناس، فواكه حمراء، كاكاو، وشوكولاتة داكنة – فاكهية واضحة بعمق كاكاو.</p>
+        </a>
+        <a class="row" href="https://volmaroastery.com" target="_blank" rel="noopener">
+          <div class="row-top"><h3>شلشلي</h3><span class="origin">إثيوبيا · يرغاتشيف</span></div>
+          <div class="row-price">53 <small>ر.س</small></div>
+          <p>توت، برقوق مجفف، وورد الشاي – معالجة طبيعية، وأوضح مثال على «العطر أولًا».</p>
+        </a>
+        <a class="row" href="https://volmaroastery.com" target="_blank" rel="noopener">
+          <div class="row-top"><h3>مزيج كلاس</h3><span class="origin">إثيوبيا · البرازيل · كوستاريكا</span></div>
+          <div class="row-price">59 <small>ر.س</small></div>
+          <p>شوكولاتة، توت بري، ومكسرات – مزيج مصمم يبرز في الإسبريسو، وينفع للفلتر كمان.</p>
+        </a>
+        <a class="row" href="https://volmaroastery.com" target="_blank" rel="noopener">
+          <div class="row-top"><h3>تامو</h3><span class="origin">أوغندا</span></div>
+          <div class="row-price">63 <small>ر.س</small></div>
+          <p>زبيب، سكر بني، وموز – أوغندية غنية، حلوة وفاكهية في نفس الوقت.</p>
+        </a>
+        <a class="row" href="https://volmaroastery.com" target="_blank" rel="noopener">
+          <div class="row-top"><h3>كاوكا</h3><span class="origin">كولومبيا · كاوكا</span></div>
+          <div class="row-price">65.13 <small>ر.س</small></div>
+          <p>حلاوة، نكهة كلاسيكية، وحموضة متوازنة – مغسولة وسهلة الشرب مع أي طريقة تحضير.</p>
+        </a>
+        <p class="menu-note">بعض المحاصيل متاحة كمان بعبوة 1 كيلو على المتجر حسب التوفر. الأسعار والتفاصيل من متجر فولما.</p>
+      </div>
+    </div>
+
+    <div class="extras" id="extras">
+      <div class="extra">
+        <img src="https://cdn.salla.sa/aelRDn/QCPd9njqiRT4Mha2sj5LaDoHzJq8bP2wuyZTtEew.webp" alt="أظرف قهوة مختصة برازيلية – 5 أظرف" loading="lazy">
+        <div><h4>أظرف مختصة – 5 أظرف</h4><p>برازيلية أو كولومبية، 15 جم للظرف، بدون طاحونة.</p><b>34.99 ر.س</b></div>
+      </div>
+      <div class="extra">
+        <img src="https://cdn.salla.sa/aelRDn/RcmtFu6jgmCMAnYl7sh06hAfDFtzgNqoEFn4GEHJ.webp" alt="توت باق فولما كبير" loading="lazy">
+        <div><h4>توت باق فولما</h4><p>صغير 33×27 سم أو كبير للدوام والجامعة.</p><b>من 19 إلى 29 ر.س</b></div>
+      </div>
+      <div class="extra">
+        <img src="https://cdn.files.salla.network/other/465586819/414943b7-4b92-477e-8ef6-9519e5beae70-original.webp" alt="10 أكواب فولما ورقية 10 أونص" loading="lazy">
+        <div><h4>10 أكواب ورقية 10 أونص</h4><p>للمشروبات الحارة والباردة، بهوية فولما.</p><b>12 ر.س</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">آراء العملاء</span>
+      <h2>اللي بيوصل، بيتكلم عن نفسه</h2>
+      <p>مقتطفات من تقييمات العملاء المنشورة على المتجر.</p>
+    </div>
+    <div class="rev-grid">
+      <div class="rev">
+        <span class="q">”</span>
+        <p>البكجنق خيااااال وجوده المحاصيل فوق الممتازه اهنيكم على الجوده والاسعار</p>
+        <cite>احلام المالكي</cite>
+      </div>
+      <div class="rev">
+        <span class="q">”</span>
+        <p>انصحكم فيها مرا لذيذذذة وريحة القهوة اول ما افتح البوكس تفوح يمي مرا</p>
+        <cite>روان السبيعي</cite>
+      </div>
+      <div class="rev">
+        <span class="q">”</span>
+        <p>القهوة خياليه و الهدايا تهبل… شكرًا فولما</p>
+        <cite>Naz Saz</cite>
+      </div>
+      <div class="rev">
+        <span class="q">”</span>
+        <p>المجموعة رائعة والنكهة والقوام يصحصح بك قبل ما تشربه .. عمل اكثر من رائع</p>
+        <cite>محمد</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head" style="text-align:center;margin-inline:auto">
+      <span class="eyebrow">أسئلة متكررة</span>
+      <h2>قبل ما تطلب</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>أقدر أختار محاصيل مختلفة جوه المجموعة؟</summary>
+        <div class="a">كل مجموعة بتوصل بتشكيلة ثابتة. التوازن: التورا وشلشلي وموجيانا. الكرم: كاوكا وموجيانا وتامو وشلشلي. السداسية: الستة كلهم. الثبات ده مقصود عشان التنوع بين المناشئ والإيحاءات يكون مضمون في كل طلب.</div>
+      </details>
+      <details>
+        <summary>الشحن مجاني فعلًا؟</summary>
+        <div class="a">نعم، الشحن مجاني داخل المجموعات عند اختيار ريدبوكس وسيلة الشحن.</div>
+      </details>
+      <details>
+        <summary>إيه الفرق بين السداسية والكرم؟</summary>
+        <div class="a">السداسية 6 محاصيل بإجمالي 1.5 كيلو، والكرم 4 محاصيل بإجمالي 1 كيلو. الاتنين معاهم توت باق كبير وأكواب وملصقات، والفرق في عدد المحاصيل وسعر العبوة.</div>
+      </details>
+      <details>
+        <summary>تنفع هدية؟</summary>
+        <div class="a">أي مجموعة بتوصل جوه توت باق فولما مع أكواب ورقية وملصقات، فبتطلع هدية كاملة من غير تغليف إضافي.</div>
+      </details>
+      <details>
+        <summary>إيه طرق التحضير المناسبة؟</summary>
+        <div class="a">أغلب المحاصيل تنفع للفلتر اليدوي زي V60 والإسبريسو، مع ضبط الطحن لكل طريقة. مزيج كلاس تحديدًا بيبرز أكتر في الإسبريسو.</div>
+      </details>
+      <details>
+        <summary>القهوة بتيجي محمصة إمتى؟</summary>
+        <div class="a">فولما بتحمّص المحاصيل وبتشحنها طازجة، والتوصيل داخل المملكة. المجموعات بتوصل بوزن 250 جرام للكيس الواحد.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <h2>ابدأ بمجموعة التوازن،<br>وخلّي الباقي على ذوقك</h2>
+    <p>3 محاصيل من 3 دول بـ 109 ر.س، ومعاهم توت باق وأكواب. لو محتاج نصيحة قبل ما تختار، كلّمنا على واتساب.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://volmaroastery.com" target="_blank" rel="noopener">اطلب من المتجر</a>
+      <a class="btn btn-ghost" href="https://wa.me/966579598681" target="_blank" rel="noopener">واتساب فولما</a>
+    </div>
+    <div class="tiny">الأسعار والتوفر كما هي على متجر فولما بتاريخ 29 ديسمبر 2026.</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <b>فولما</b>
+        <div style="margin-top:8px">محمصة قهوة مختصة – محاصيل من إثيوبيا وكولومبيا والبرازيل وأوغندا</div>
+      </div>
+      <div class="links">
+        <a href="https://volmaroastery.com" target="_blank" rel="noopener">المتجر الرسمي</a>
+        <a href="https://wa.me/966579598681" target="_blank" rel="noopener">واتساب: <bdi dir="ltr">+966 57 959 8681</bdi></a>
+      </div>
+      <div class="links">
+        <a href="#bundles">المجموعات</a>
+        <a href="#crops">المحاصيل</a>
+        <a href="#faq">أسئلة متكررة</a>
+      </div>
+    </div>
+    <div class="foot-note">
+      صفحة تعريفية من إعداد عبدالله المصري كعرض تصميم لمحمصة فولما. المنتجات والأسعار والصور والتقييمات من متجر فولما الرسمي،
+      والطلب بيتم من خلال المتجر نفسه. الصفحة مش تابعة للمحمصة ومش بديل عن المتجر.
+    </div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="m1" href="https://volmaroastery.com" target="_blank" rel="noopener">اطلب من المتجر</a>
+  <a class="m2" href="https://wa.me/966579598681" target="_blank" rel="noopener">واتساب</a>
+</div>
+
+</body>
+</html>
